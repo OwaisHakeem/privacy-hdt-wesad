@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "privacy-hdt-wesad: privacy granularity in federated learning on wearable physiological data"
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: Hakeem
+    given-names: Owais
+    affiliation: "School of Computing, Ulster University"
+    orcid: "https://orcid.org/0000-0003-4986-1971"
+repository-code: "https://github.com/OwaisHakeem/privacy-hdt-wesad"
+license: MIT
+abstract: >-
+  Reproducible pipeline comparing centralised training, federated averaging,
+  participant-level differential privacy (DP-FedAvg) and sample-level
+  differential privacy (DP-SGD with Opacus) under one matched configuration on
+  the WESAD wearable dataset, with leave-one-subject-out evaluation, per-class
+  analysis and membership-inference attacks.
+keywords:
+  - federated learning
+  - differential privacy
+  - membership inference
+  - wearable sensing
+  - physiological signals
+  - stress detection
+  - WESAD
